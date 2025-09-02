@@ -1,0 +1,85 @@
+# LaTeX intermediate & auxiliary files
+*.aux
+*.log
+*.lof
+*.lot
+*.fls
+*.out
+*.toc
+*.fmt
+*.fot
+*.cb
+*.cb2
+*.idx
+*.ilg
+*.ind
+*.inx
+*.synctex.gz
+*.synctex(busy)
+*.fdb_latexmk
+*.blg
+*.bbl
+*.bcf
+*.run.xml
+*.pdfsync
+*.xdv
+
+# Beamer / presentations
+*.nav
+*.snm
+*.vrb
+
+# Glossaries / acronyms
+*.acn
+*.acr
+*.alg
+*.glg
+*.glo
+*.gls
+*.glsdefs
+*.ist
+
+# Minted / listings
+_minted*
+*.pyg
+
+# TikZ & externalization
+*.dpth
+*.md5
+*.auxlock
+
+# MakeIndex / nomenclature
+*.nlo
+*.nls
+
+# MetaPost
+*.mp
+*.mpx
+
+# PSTricks
+*.ps
+
+# Other generated
+*.dvi
+*.xdv
+
+# Latexmk & arara
+.latexmk
+latexmkrc
+
+# Build / output directories (customize as needed)
+build/
+output/
+dist/
+auto/
+
+# Editors / OS
+*.swp
+*.swx
+*~
+.#*
+Thumbs.db
+.DS_Store
+
+# Uncomment to ignore final PDFs (keep if you want to version built docs)
+# *.pdf
